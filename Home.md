@@ -9,3 +9,5 @@
 [Sustain User Stories](https://github.com/kdoan93/Hackathon-Summer-2024/wiki/Sustain-User-Stories)
 
 [Sustain Wireframes](https://github.com/kdoan93/Hackathon-Summer-2024/wiki/Sustain-Wireframes)
+
+[Thoughts and Reflections](https://github.com/kdoan93/Hackathon-Summer-2024/wiki/Thoughts-and-Reflections)
