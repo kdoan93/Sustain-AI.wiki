@@ -33,7 +33,8 @@ Creating a clean and intuitive interface was crucial. We focused on making the s
 
 ## Key Takeaways and Future Steps
 The development of "Sustain" has been a rewarding experience, highlighting the importance of thorough planning, flexible design, and robust error handling. We learned the value of anticipating potential user issues, such as vague inputs, and proactively designing solutions. The integration of voice-to-text capabilities as it enhance the app's accessibility and versatility.
-##
+
+## Moving Forward
 Moving forward, we plan to refine the app further by integrating additional data sources, improving the accuracy of calorie calculations, and exploring more personalized dietary recommendations. The journey has just begun, and we're excited about the potential of "Sustain" to positively impact users' health and dietary habits.
 
 Stay tuned for more updates as we continue to develop and enhance "Sustain"!
